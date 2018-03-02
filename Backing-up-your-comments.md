@@ -1,3 +1,3 @@
 Imagine someone deleted the contents of your web server (perhaps you accidentally). Then your Hashover comments would be lost if you stored then in JSON or XML format. What can you do to back them up?
 
-The comments are stored in the `hashover-next/hashover/pages/` folder. To back up them you must download the content of the `pages` folder and the `hashover-next/hashover/scripts/settings.php` file. The `settings.php` file is necessary because the encryption key and your settings are stored there, without them you can't easily recover your comments.
+The comments and their metadata are stored in the `hashover/comments/` folder. Just download that folder. Note that you need the encryption key (`$encryptionKey`) from `hashover/backend/classes/secrets.php` in order to recover your comments.
